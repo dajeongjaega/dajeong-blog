@@ -194,7 +194,6 @@ const HEADER = `  <div class="bg-decor" aria-hidden="true"></div>
         <span class="hero-tag">방문목욕</span>
       </div>
       <p class="hero-tagline">내 부모, 내 가족처럼 한결같은 마음으로 모시겠습니다.</p>
-      <p class="hero-status">경상남도 밀양시 · 장기요양기관 지정 신청 절차 진행 중</p>
     </div>
   </header>`;
 
